@@ -1,0 +1,1 @@
+{ "name": "kvdb", "version": "1.0.0", "description": "A small in-memory key-value store with expiry, transactions and a replayable log, plus a browser console.", "type": "module", "scripts": { "test": "node --test", "start": "python3 -m http.server 8720" }, "license": "MIT" }
